@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Pembelajaran Interaktif PAI - Akidah Fase F</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Amiri for Islamic Aesthetic -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b1329;
+        }
+        .arabic-font {
+            font-family: 'Amiri', serif;
+        }
+        /* Custom scrollbar for material text */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(16, 185, 129, 0.3);
+            border-radius: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: rgba(16, 185, 129, 0.5);
+        }
+        /* Glassmorphism utility */
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="h-screen w-screen overflow-hidden flex flex-col text-slate-100">
+
+    <!-- Header / Top Navigation Bar -->
+    <header class="h-16 shrink-0 bg-slate-900/90 border-b border-emerald-900/40 flex items-center justify-between px-6 z-10">
+        <div class="flex items-center gap-3">
+            <div class="p-2 bg-emerald-500/10 rounded-lg border border-emerald-500/30">
+                <i data-lucide="book-open" class="w-6 h-6 text-emerald-400"></i>
+            </div>
+            <div>
+                <h1 class="text-sm font-bold tracking-wider text-emerald-400 uppercase">AKIDAH ISLAM - FASE F</h1>
+                <p class="text-[11px] text-slate-400 -mt-0.5">Media Pembelajaran Interaktif PAI</p>
+            </div>
+        </div>
+
+        <!-- Identity and Badge -->
+        <div class="flex items-center gap-4">
+            <div class="text-right hidden md:block">
+                <span class="text-xs text-slate-400 block">Penyusun:</span>
+                <span class="text-sm font-semibold text-emerald-300">Saiful Umam, S.Pd.I</span>
+            </div>
+            <div class="h-8 w-px bg-slate-700 hidden md:block"></div>
+            <div class="bg-emerald-950/80 border border-emerald-700/50 rounded-full px-3 py-1 flex items-center gap-1.5">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span class="text-[11px] font-medium text-emerald-300">SMA MBS Yogyakarta</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Workspace in 16:9 layout -->
+    <main class="grow flex flex-col lg:flex-row overflow-hidden">
+        
+        <!-- LEFT HALF: Content, Learning Objectives, Material (50% Width) -->
+        <section class="w-full lg:w-1/2 flex flex-col h-full bg-slate-950/40 border-r border-emerald-950/50 overflow-hidden">
+            
+            <!-- Tab Controls at Top -->
+            <div class="flex border-b border-slate-800 bg-slate-900/40 shrink-0">
+                <button onclick="switchTab('tujuan')" id="btn-tab-tujuan" class="flex-1 py-3 px-4 text-sm font-medium border-b-2 border-emerald-500 text-emerald-400 flex items-center justify-center gap-2 hover:bg-slate-900/60 transition-all duration-200">
+                    <i data-lucide="target" class="w-4 h-4"></i>
+                    <span>Tujuan Pembelajaran</span>
+                </button>
+                <button onclick="switchTab('materi')" id="btn-tab-materi" class="flex-1 py-3 px-4 text-sm font-medium border-b-2 border-transparent text-slate-400 flex items-center justify-center gap-2 hover:bg-slate-900/60 hover:text-slate-200 transition-all duration-200">
+                    <i data-lucide="file-text" class="w-4 h-4"></i>
+                    <span>Uraian Materi</span>
+                </button>
+                <button onclick="switchTab('evaluasi')" id="btn-tab-evaluasi" class="flex-1 py-3 px-4 text-sm font-medium border-b-2 border-transparent text-slate-400 flex items-center justify-center gap-2 hover:bg-slate-900/60 hover:text-slate-200 transition-all duration-200">
+                    <i data-lucide="award" class="w-4 h-4"></i>
+                    <span>Kuis Interaktif</span>
+                </button>
+            </div>
+
+            <!-- Tab Content Display Area -->
+            <div class="grow overflow-y-auto p-6 custom-scrollbar flex flex-col">
+                
+                <!-- TAB 1: TUJUAN PEMBELAJARAN -->
+                <div id="tab-content-tujuan" class="space-y-6 block">
+                    <div class="bg-gradient-to-r from-emerald-950/50 to-teal-950/20 p-5 rounded-2xl border border-emerald-500/20">
+                        <h3 class="text-xl font-bold text-emerald-300 mb-2 flex items-center gap-2">
+                            <i data-lucide="compass" class="w-5 h-5 text-emerald-400"></i>
+                            Memperkokoh Akidah di Era Modern
+                        </h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Materi PAI dan Budi Pekerti Fase F untuk membekali peserta didik agar mampu menganalisis berbagai tantangan akidah di tengah pesatnya perkembangan teknologi global.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xs font-semibold text-emerald-400 uppercase tracking-widest mb-3">Target Kompetensi Capaian</h4>
+                        <div class="space-y-3">
+                            <div class="flex gap-3 bg-slate-900/40 p-4 rounded-xl border border-slate-800 hover:border-emerald-500/20 transition-all">
+                                <div class="w-8 h-8 rounded-full bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0 font-bold text-sm">1</div>
+                                <p class="text-sm text-slate-300">Peserta didik mampu menganalisis konsep ketauhidan dan bahaya syirik modern yang samar dalam aktivitas kehidupan masa kini.</p>
+                            </div>
+                            <div class="flex gap-3 bg-slate-900/40 p-4 rounded-xl border border-slate-800 hover:border-emerald-500/20 transition-all">
+                                <div class="w-8 h-8 rounded-full bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0 font-bold text-sm">2</div>
+                                <p class="text-sm text-slate-300">Mengidentifikasi jenis-jenis perilaku yang mengikis keteguhan iman dan menguraikan solusinya secara normatif dan logis.</p>
+                            </div>
+                            <div class="flex gap-3 bg-slate-900/40 p-4 rounded-xl border border-slate-800 hover:border-emerald-500/20 transition-all">
+                                <div class="w-8 h-8 rounded-full bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0 font-bold text-sm">3</div>
+                                <p class="text-sm text-slate-300">Menghubungkan konsep tauhid dalam tindakan nyata sehari-hari untuk mewujudkan akhlakul karimah yang kokoh.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Instruction Box pointing to AR -->
+                    <div class="bg-amber-500/10 border border-amber-500/20 rounded-xl p-4 flex gap-3 items-start">
+                        <i data-lucide="info" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5 animate-bounce"></i>
+                        <div>
+                            <h5 class="text-sm font-semibold text-amber-300">Petunjuk Pembelajaran Interaktif</h5>
+                            <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                                Silakan gunakan media 3D di sebelah kanan halaman untuk memvisualisasikan struktur dan pilar akidah secara nyata. Anda dapat memutar, memperbesar, serta mengklik model tersebut.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: URAIAN MATERI -->
+                <div id="tab-content-materi" class="space-y-6 hidden">
+                    <!-- Arabic Quote Decorator -->
+                    <div class="text-center bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 my-2">
+                        <p class="arabic-font text-2xl text-emerald-300 mb-1 leading-relaxed" dir="rtl">قُلْ هُوَ اللّٰهُ اَحَدٌۚ</p>
+                        <p class="text-xs text-slate-400 italic">"Katakanlah (Muhammad), Dialah Allah, Yang Maha Esa." (QS. Al-Ikhlas: 1)</p>
+                    </div>
+
+                    <!-- Material Navigation Accordion/Sub-tabs -->
+                    <div class="flex gap-2 border-b border-slate-800 pb-2">
+                        <button id="subtab-btn-1" onclick="switchSubTab(1)" class="text-xs px-3 py-1.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">1. Hakikat Akidah</button>
+                        <button id="subtab-btn-2" onclick="switchSubTab(2)" class="text-xs px-3 py-1.5 rounded-full bg-slate-900 text-slate-400 hover:text-slate-200 border border-slate-800">2. Syirik Era Modern</button>
+                        <button id="subtab-btn-3" onclick="switchSubTab(3)" class="text-xs px-3 py-1.5 rounded-full bg-slate-900 text-slate-400 hover:text-slate-200 border border-slate-800">3. Menjaga Iman</button>
+                    </div>
+
+                    <!-- Subtab Contents -->
+                    <div id="subtab-1" class="space-y-4">
+                        <h4 class="text-base font-bold text-slate-200">Hakikat Akidah dan Tauhid</h4>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Secara bahasa, <strong>akidah</strong> berarti ikatan atau perjanjian yang kokoh. Dalam ajaran Islam, akidah merujuk pada keyakinan mendalam yang tertanam dalam hati tanpa keraguan sedikit pun, melandasi seluruh perilaku dan ibadah seorang muslim.
+                        </p>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Pilar utama akidah adalah <strong>Tauhid</strong> (mengesakan Allah SWT), yang terbagi menjadi tiga dimensi penting:
+                        </p>
+                        <ul class="list-disc pl-5 text-sm text-slate-300 space-y-1.5">
+                            <li><strong class="text-emerald-300">Tauhid Rububiyyah:</strong> Meyakini Allah sebagai satu-satunya pencipta, pengatur, dan pemelihara alam semesta.</li>
+                            <li><strong class="text-emerald-300">Tauhid Uluhiyyah:</strong> Mengesakan Allah dalam segala bentuk ibadah dan penghambaan diri.</li>
+                            <li><strong class="text-emerald-300">Tauhid Asma' was-Sifat:</strong> Mengimani nama-nama dan sifat-sifat mulia Allah sesuai dengan tuntunan Al-Qur'an dan Sunnah.</li>
+                        </ul>
+                    </div>
+
+                    <div id="subtab-2" class="space-y-4 hidden">
+                        <h4 class="text-base font-bold text-slate-200">Tantangan Syirik di Era Modern</h4>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Jika pada masa lampau syirik dominan berupa penyembahan berhala fisik, di era modern ini bentuk syirik menjadi lebih samar, halus, dan tak kasat mata (Syirik Khafi).
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2">
+                            <div class="bg-slate-900/50 p-3 rounded-lg border border-slate-800">
+                                <span class="text-xs font-semibold text-rose-400 block mb-1">Sekularisasi Pikiran</span>
+                                <p class="text-xs text-slate-400">Pemisahan agama dari urusan kehidupan sehari-hari (politik, sains, sosial).</p>
+                            </div>
+                            <div class="bg-slate-900/50 p-3 rounded-lg border border-slate-800">
+                                <span class="text-xs font-semibold text-rose-400 block mb-1">Hubbud-Dunya</span>
+                                <p class="text-xs text-slate-400">Mendewakan harta, tahta, dan popularitas secara berlebihan di atas ketaatan kepada Allah.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="subtab-3" class="space-y-4 hidden">
+                        <h4 class="text-base font-bold text-slate-200">Ikhtiar Mempertahankan Akidah</h4>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Beberapa langkah konkret yang bisa diambil oleh remaja/pelajar muslim di era disrupsi informasi untuk menjaga kemurnian akidah:
+                        </p>
+                        <div class="space-y-2">
+                            <div class="p-3 bg-emerald-950/20 border-l-2 border-emerald-500 rounded-r-lg">
+                                <p class="text-xs font-bold text-emerald-300">Mempelajari Ilmu Agama secara Terstruktur</p>
+                                <p class="text-[11px] text-slate-300">Menghindari pemahaman agama instan yang bersumber dari media sosial tanpa verifikasi (tabayyun).</p>
+                            </div>
+                            <div class="p-3 bg-emerald-950/20 border-l-2 border-emerald-500 rounded-r-lg">
+                                <p class="text-xs font-bold text-emerald-300">Memperbanyak Tadabbur Alam dan Dzikir</p>
+                                <p class="text-[11px] text-slate-300">Menyadari kebesaran pencipta lewat sains, seperti visualisasi 3D alam semesta yang menambah keimanan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 3: KUIS INTERAKTIF -->
+                <div id="tab-content-evaluasi" class="space-y-6 hidden">
+                    <div class="bg-slate-900/40 p-5 rounded-xl border border-slate-800">
+                        <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest block mb-2">Evaluasi Cepat</span>
+                        <h4 class="text-sm font-semibold text-slate-200 mb-4">"Mengesakan Allah SWT dalam segala bentuk ibadah dan penyerahan diri secara mutlak merupakan arti dari..."</h4>
+                        
+                        <div class="space-y-2">
+                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-3 rounded-lg bg-slate-900 border border-slate-800 hover:bg-slate-800/50 transition text-xs flex justify-between items-center group">
+                                <span>A. Tauhid Rububiyyah</span>
+                                <i data-lucide="circle" class="w-4 h-4 text-slate-600 group-hover:text-slate-400"></i>
+                            </button>
+                            <button onclick="checkAnswer(this, true)" class="w-full text-left p-3 rounded-lg bg-slate-900 border border-slate-800 hover:bg-slate-800/50 transition text-xs flex justify-between items-center group">
+                                <span>B. Tauhid Uluhiyyah</span>
+                                <i data-lucide="circle" class="w-4 h-4 text-slate-600 group-hover:text-slate-400"></i>
+                            </button>
+                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-3 rounded-lg bg-slate-900 border border-slate-800 hover:bg-slate-800/50 transition text-xs flex justify-between items-center group">
+                                <span>C. Tauhid Asma' was-Sifat</span>
+                                <i data-lucide="circle" class="w-4 h-4 text-slate-600 group-hover:text-slate-400"></i>
+                            </button>
+                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-3 rounded-lg bg-slate-900 border border-slate-800 hover:bg-slate-800/50 transition text-xs flex justify-between items-center group">
+                                <span>D. Syirik Khafi</span>
+                                <i data-lucide="circle" class="w-4 h-4 text-slate-600 group-hover:text-slate-400"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div id="quiz-feedback" class="hidden p-4 rounded-xl text-xs flex items-start gap-3 transition-all duration-300">
+                        <!-- Content injected via JS -->
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer of Left Panel: Copyright & Brand -->
+            <div class="p-4 bg-slate-950 border-t border-slate-900 flex justify-between items-center text-[10px] text-slate-500 shrink-0">
+                <span>© 2026 PAI Akidah Fase F</span>
+                <span>SMA MBS Yogyakarta — Saiful Umam</span>
+            </div>
+
+        </section>
+
+        <!-- RIGHT HALF: Full-Height 3D/AR Panel (50% Width) -->
+        <section class="w-full lg:w-1/2 h-full flex flex-col relative bg-slate-900">
+            
+            <!-- Floating overlay headers inside 3D viewer -->
+            <div class="absolute top-4 left-4 z-10 pointer-events-none">
+                <div class="bg-slate-950/80 backdrop-blur-md px-3 py-1.5 rounded-lg border border-emerald-500/30 flex items-center gap-2">
+                    <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
+                    <span class="text-[11px] font-bold text-emerald-300 uppercase tracking-wider">3D AR Viewer (Assemblr Edu)</span>
+                </div>
+            </div>
+
+            <div class="absolute top-4 right-4 z-10 flex gap-2">
+                <button onclick="refreshIframe()" class="p-2 bg-slate-950/80 backdrop-blur-md rounded-lg border border-slate-800 text-slate-300 hover:text-white hover:bg-slate-900 transition-all" title="Reset Simulasi">
+                    <i data-lucide="rotate-cw" class="w-4 h-4"></i>
+                </button>
+                <button onclick="toggleFullScreen()" class="p-2 bg-slate-950/80 backdrop-blur-md rounded-lg border border-slate-800 text-slate-300 hover:text-white hover:bg-slate-900 transition-all" title="Layar Penuh">
+                    <i data-lucide="maximize" class="w-4 h-4" id="fullscreen-icon"></i>
+                </button>
+            </div>
+
+            <!-- EMBEDDED IFRAME AREA -->
+            <div class="grow w-full h-full relative" id="iframe-container">
+                <!-- Embedded Assemblr Edu Iframe -->
+                <iframe 
+                    id="assemblr-iframe"
+                    src="https://viewer.assemblrworld.com/Embed/-cGrpc3d4rzbQKsAxwzt" 
+                    allow="camera; microphone; gyroscope; accelerometer; magnetometer; xr-spatial-tracking; fullscreen" 
+                    allowFullScreen
+                    class="w-full h-full border-0 absolute inset-0 bg-slate-950"
+                ></iframe>
+            </div>
+
+            <!-- Tiny instructional bar under the 3D model viewer -->
+            <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 bg-slate-950/80 backdrop-blur-md px-4 py-2 rounded-full border border-slate-800 text-[11px] text-slate-400 flex items-center gap-2 pointer-events-none whitespace-nowrap shadow-xl">
+                <i data-lucide="mouse-pointer-click" class="w-3.5 h-3.5 text-emerald-400"></i>
+                <span>Gunakan mouse/sentuhan untuk berinteraksi dengan model 3D di atas</span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JS Logic for Tabs, Interactivity, and UI Responsiveness -->
+    <script>
+        // Initialize Lucide Icons
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+
+        // Tabs Switching System
+        function switchTab(tabId) {
+            // Hide all tab contents
+            document.getElementById('tab-content-tujuan').classList.add('hidden');
+            document.getElementById('tab-content-materi').classList.add('hidden');
+            document.getElementById('tab-content-evaluasi').classList.add('hidden');
+
+            // Reset tab button states to transparent
+            const buttons = ['tujuan', 'materi', 'evaluasi'];
+            buttons.forEach(btn => {
+                const element = document.getElementById(`btn-tab-${btn}`);
+                element.className = "flex-1 py-3 px-4 text-sm font-medium border-b-2 border-transparent text-slate-400 flex items-center justify-center gap-2 hover:bg-slate-900/60 hover:text-slate-200 transition-all duration-200";
+            });
+
+            // Show selected tab content
+            document.getElementById(`tab-content-${tabId}`).classList.remove('hidden');
+
+            // Style the active button
+            const activeBtn = document.getElementById(`btn-tab-${tabId}`);
+            activeBtn.className = "flex-1 py-3 px-4 text-sm font-medium border-b-2 border-emerald-500 text-emerald-400 flex items-center justify-center gap-2 hover:bg-slate-900/60 transition-all duration-200";
+        }
+
+        // Subtabs inside Materi section
+        function switchSubTab(subNum) {
+            // Hide all subtabs
+            document.getElementById('subtab-1').classList.add('hidden');
+            document.getElementById('subtab-2').classList.add('hidden');
+            document.getElementById('subtab-3').classList.add('hidden');
+
+            // Reset buttons
+            for (let i = 1; i <= 3; i++) {
+                const btn = document.getElementById(`subtab-btn-${i}`);
+                btn.className = "text-xs px-3 py-1.5 rounded-full bg-slate-900 text-slate-400 hover:text-slate-200 border border-slate-800";
+            }
+
+            // Show target
+            document.getElementById(`subtab-${subNum}`).classList.remove('hidden');
+            
+            // Activate button
+            const activeBtn = document.getElementById(`subtab-btn-${subNum}`);
+            activeBtn.className = "text-xs px-3 py-1.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30";
+        }
+
+        // Kuis Answer Checking Logic
+        function checkAnswer(button, isCorrect) {
+            const feedbackBox = document.getElementById('quiz-feedback');
+            feedbackBox.classList.remove('hidden');
+            
+            // Reset all buttons visual in the quiz section
+            const quizContainer = button.parentElement;
+            const buttons = quizContainer.querySelectorAll('button');
+            buttons.forEach(btn => {
+                btn.className = "w-full text-left p-3 rounded-lg bg-slate-900 border border-slate-800 hover:bg-slate-800/50 transition text-xs flex justify-between items-center group text-slate-400";
+                const icon = btn.querySelector('i');
+                icon.setAttribute('data-lucide', 'circle');
+            });
+
+            if (isCorrect) {
+                button.className = "w-full text-left p-3 rounded-lg bg-emerald-500/10 border border-emerald-500 text-emerald-300 text-xs flex justify-between items-center";
+                const icon = button.querySelector('i');
+                icon.setAttribute('data-lucide', 'check-circle-2');
+                icon.className = "w-4 h-4 text-emerald-400";
+                
+                feedbackBox.className = "p-4 rounded-xl text-xs flex items-start gap-3 bg-emerald-500/10 border border-emerald-500/30 text-emerald-200";
+                feedbackBox.innerHTML = `
+                    <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+                    <div>
+                        <strong class="block text-emerald-300 font-semibold mb-0.5">Jawaban Benar!</strong>
+                        <span>Tepat sekali. Tauhid Uluhiyyah mengesakan Allah SWT dalam beribadah, ketaatan, dan ketundukan secara mutlak.</span>
+                    </div>
+                `;
+            } else {
+                button.className = "w-full text-left p-3 rounded-lg bg-rose-500/10 border border-rose-500 text-rose-300 text-xs flex justify-between items-center";
+                const icon = button.querySelector('i');
+                icon.setAttribute('data-lucide', 'x-circle');
+                icon.className = "w-4 h-4 text-rose-400";
+
+                feedbackBox.className = "p-4 rounded-xl text-xs flex items-start gap-3 bg-rose-500/10 border border-rose-500/30 text-rose-200";
+                feedbackBox.innerHTML = `
+                    <i data-lucide="x-circle" class="w-5 h-5 text-rose-400 shrink-0"></i>
+                    <div>
+                        <strong class="block text-rose-300 font-semibold mb-0.5">Jawaban Belum Tepat</strong>
+                        <span>Silakan baca kembali submateri "Hakikat Akidah" pada tab Uraian Materi untuk menemukan jawabannya.</span>
+                    </div>
+                `;
+            }
+            lucide.createIcons();
+        }
+
+        // Action to Refresh / Reload the Assemblr IFrame
+        function refreshIframe() {
+            const iframe = document.getElementById('assemblr-iframe');
+            iframe.src = iframe.src;
+        }
+
+        // Full Screen Toggle for Right 3D Area
+        function toggleFullScreen() {
+            const container = document.getElementById('iframe-container');
+            const fsIcon = document.getElementById('fullscreen-icon');
+            
+            if (!document.fullscreenElement) {
+                container.requestFullscreen().catch(err => {
+                    console.log(`Error attempting to enable fullscreen: ${err.message}`);
+                });
+                fsIcon.setAttribute('data-lucide', 'minimize');
+            } else {
+                document.exitFullscreen();
+                fsIcon.setAttribute('data-lucide', 'maximize');
+            }
+            lucide.createIcons();
+        }
+    </script>
+</body>
+</html>
